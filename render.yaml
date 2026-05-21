@@ -14,4 +14,5 @@ services:
         value: "7"
       - key: COOKIE_SECURE
         value: "true" # Render serves HTTPS
-      # DATABASE_URL added (sync:false) when the Neon-backed postgres stores land.
+      - key: DATABASE_URL
+        sync: false # set in the Render dashboard to the Neon pooled connection string
