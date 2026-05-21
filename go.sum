@@ -1,0 +1,8 @@
+github.com/PS-safe/auth v0.0.0-20260515073430-8b45bce942e4 h1:qW4hOJpyIsxieypnB+LBohA6JDfX3wf7+pfnCutO2z0=
+github.com/PS-safe/auth v0.0.0-20260515073430-8b45bce942e4/go.mod h1:WNBPvA/VgwesBpAqsdaisZ/4t5bqA4kFdzEcAF2MVBM=
+github.com/PS-safe/shortlink v0.0.0-20260512025805-61d4a7d2f955 h1:RqFJqepKevyYuJR+WBEBMcLdaHBU8YX4kZNoz1DPKEc=
+github.com/PS-safe/shortlink v0.0.0-20260512025805-61d4a7d2f955/go.mod h1:uYoQePOdezkgYD/nocTEmQN0zlzvgaf9/a79olr3I2k=
+golang.org/x/crypto v0.51.0 h1:IBPXwPfKxY7cWQZ38ZCIRPI50YLeevDLlLnyC5wRGTI=
+golang.org/x/crypto v0.51.0/go.mod h1:8AdwkbraGNABw2kOX6YFPs3WM22XqI4EXEd8g+x7Oc8=
+golang.org/x/sys v0.44.0 h1:ildZl3J4uzeKP07r2F++Op7E9B29JRUy+a27EibtBTQ=
+golang.org/x/sys v0.44.0/go.mod h1:4GL1E5IUh+htKOUEOaiffhrAeqysfVGipDYzABqnCmw=

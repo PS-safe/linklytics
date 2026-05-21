@@ -1,0 +1,17 @@
+# Render blueprint. Deploy: connect the repo on render.com, it reads this file.
+# Free plan cold-starts after ~15 min idle; a cron-job.org ping to /healthz keeps it warm.
+services:
+  - type: web
+    name: linklytics
+    runtime: go
+    plan: free
+    region: singapore # closest to TH
+    buildCommand: go build -o app ./cmd/server
+    startCommand: ./app
+    healthCheckPath: /healthz
+    envVars:
+      - key: SLUG_LEN
+        value: "7"
+      - key: COOKIE_SECURE
+        value: "true" # Render serves HTTPS
+      # DATABASE_URL added (sync:false) when the Neon-backed postgres stores land.
